@@ -1,72 +1,20 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/dsa-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/dsa-light.svg" width="100%" alt="Daily DSA journal"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/dsa-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/dsa-light.svg" width="100%" alt="LeetCode solutions. Notes and solutions from my daily practice."></picture>
 
-<div align="center">
+# LeetCode Solutions and Notes
 
-# Daily DSA & LeetCode Journal
+My notes and solutions from daily LeetCode practice, organised by topic. There are 430+ problems documented here so far, in Python and C++. My full practice history is on my [LeetCode profile](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/).
 
-### Building problem-solving depth, one question at a time
+Each problem has its own Markdown file with:
 
-<p align="center">
-  <a href="https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
-  </a>
-  <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/DSA-Daily%20Practice-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interview-Prep-success?style=for-the-badge" />
-</p>
+- the problem link, difficulty and tags
+- my first idea and the approach I used
+- the code, with a dry run on an example
+- time and space complexity
+- edge cases and related problems
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F59E0B&center=true&vCenter=true&width=700&lines=Daily+LeetCode+Practice;Data+Structures+%26+Algorithms+Journal;Problem+Solving+%2B+Interview+Thinking;Learning+Through+Consistency" alt="Typing SVG" />
+I use these notes for revision, so they focus on how I reached the solution and what to remember for similar problems.
 
-</div>
-
----
-
-## About This Repository
-
-This repository is my **daily DSA and LeetCode problem-solving journal**.
-
-The goal of this repo is not just to store solutions, but to document:
-
-- how I approached each problem
-- what my first thought process was
-- different ways to solve the same question
-- time and space complexity tradeoffs
-- edge cases
-- interview takeaways
-- what I learned from each problem
-
-Instead of uploading only code, I am maintaining each problem as a **well-explained markdown note**, so this repository becomes both:
-
-- a **revision resource for interviews**
-- a **proof of problem-solving ability**
-- a **record of consistency and growth**
-
----
-
-## What You'll Find Here
-
-Each problem is documented in a single `.md` file and includes:
-
-- Problem link
-- Difficulty
-- Topic tags
-- Problem summary
-- My initial thought / intuition
-- Approach explanation
-- Code (Python / C++)
-- Dry run with example
-- Time & space complexity
-- Edge cases
-- Interview takeaway
-- Key pattern & related problems
-
----
-
-## Repository Structure
-
-Solutions are organized by **topic / approach** so it's easy to revise a single pattern at a time.
+## Structure
 
 ```text
 DAILY-_DSA_Q_LEETCODE/
@@ -95,59 +43,9 @@ DAILY-_DSA_Q_LEETCODE/
 ├── design/   (9 problems)
 ```
 
----
-
-## Consistency Over Time
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MOHAMMED-GHANIM-SIDDIQUI&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-## Contribution Pattern
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2a5298/MOHAMMED-GHANIM-SIDDIQUI" />
-</p>
-
----
-
-## My Approach to Problem Solving
-
-### 1. The natural first idea
-What comes to mind first when I see the problem?
-
-### 2. The brute-force baseline
-Even if it is not efficient, can I first think of a correct solution?
-
-### 3. The optimization step
-How do I improve the approach?
-
-### 4. The pattern
-What interview pattern does the problem belong to?
-
-### 5. The takeaway
-What should I remember when I see a similar question again?
-
----
-
-## Topics Index
-
-Jump to a topic:
+## Topics
 
 [Arrays & Hashing (33)](#arrays-hashing) · [Two Pointers (17)](#two-pointers) · [Sliding Window (27)](#sliding-window) · [Stack & Queue (12)](#stack-queue) · [Binary Search (18)](#binary-search) · [Linked List (4)](#linked-list) · [Trees (14)](#trees) · [Trie (3)](#trie) · [Heap / Priority Queue (11)](#heap-priority-queue) · [Intervals (4)](#intervals) · [Greedy (45)](#greedy) · [Backtracking (6)](#backtracking) · [Graphs (12)](#graphs) · [Union Find (9)](#union-find) · [Dynamic Programming (47)](#dynamic-programming) · [Bit Manipulation (19)](#bit-manipulation) · [Math & Geometry (42)](#math-geometry) · [Strings (28)](#strings) · [Matrix / Grid (25)](#matrix-grid) · [Design (9)](#design)
-
----
-
-## Languages Used
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-1e3c72?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-2a5298?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-</p>
-
----
 
 ## Problem Index by Topic
 
@@ -722,38 +620,3 @@ _9 problems_
 | 3408 | Design Task Manager | Medium | [View](./design/3408_design_task_manager.md) |
 | 3484 | Design Spreadsheet | Medium | [View](./design/3484_design_spreadsheet.md) |
 | 3508 | Implement Router | Medium | [View](./design/3508_implement_router.md) |
-
----
-
-> **430 problems** solved and growing. This index updates as new problems are added daily.
-
----
-
-## Learning Philosophy
-
-I believe strong problem solving is built through:
-
-* **consistency over intensity**
-* **understanding over memorization**
-* **explanation over blind coding**
-* **patterns over isolated tricks**
-
-That is why this repo is maintained as a **journal of thinking**, not just an answer bank.
-
----
-
-## LeetCode Profile
-
-You can track my practice here:
-
-**LeetCode:** [leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/)
-
----
-
-<div align="center">
-
-### More problems coming daily
-
-*Small problems solved daily compound into real skill.*
-
-</div>
