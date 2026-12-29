@@ -2,7 +2,7 @@
 
 # LeetCode Solutions and Notes
 
-My notes and solutions from daily LeetCode practice, organised by topic. There are 430+ problems documented here so far, in Python and C++. My full practice history is on my [LeetCode profile](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/).
+My notes and solutions from daily LeetCode practice, organised by topic. There are 450+ solutions documented here so far, in Python and C++. My full practice history is on my [LeetCode profile](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/).
 
 Each problem has its own Markdown file with:
 
@@ -11,6 +11,8 @@ Each problem has its own Markdown file with:
 - the code, with a dry run on an example
 - time and space complexity
 - edge cases and related problems
+
+The code in each note is what I submitted on LeetCode. The written explanation around it is prepared with AI help.
 
 I use these notes for revision, so they focus on how I reached the solution and what to remember for similar problems.
 
@@ -21,37 +23,37 @@ DAILY-_DSA_Q_LEETCODE/
 │
 ├── README.md
 ├── CLAUDE.md
-├── arrays-and-hashing/   (33 problems)
-├── two-pointers/   (17 problems)
-├── sliding-window/   (27 problems)
+├── arrays-and-hashing/   (46 problems)
+├── two-pointers/   (18 problems)
+├── sliding-window/   (28 problems)
 ├── stack-and-queue/   (12 problems)
-├── binary-search/   (18 problems)
-├── linked-list/   (4 problems)
-├── trees/   (14 problems)
-├── trie/   (3 problems)
-├── heap/   (11 problems)
-├── intervals/   (4 problems)
-├── greedy/   (45 problems)
+├── binary-search/   (22 problems)
+├── linked-list/   (6 problems)
+├── trees/   (17 problems)
+├── trie/   (4 problems)
+├── heap/   (13 problems)
+├── intervals/   (5 problems)
+├── greedy/   (50 problems)
 ├── backtracking/   (6 problems)
-├── graphs/   (12 problems)
-├── union-find/   (9 problems)
-├── dynamic-programming/   (47 problems)
+├── graphs/   (20 problems)
+├── union-find/   (10 problems)
+├── dynamic-programming/   (54 problems)
 ├── bit-manipulation/   (19 problems)
-├── math-and-geometry/   (42 problems)
-├── strings/   (28 problems)
-├── matrix/   (25 problems)
+├── math-and-geometry/   (50 problems)
+├── strings/   (37 problems)
+├── matrix/   (26 problems)
 ├── design/   (9 problems)
 ```
 
 ## Topics
 
-[Arrays & Hashing (33)](#arrays-hashing) · [Two Pointers (17)](#two-pointers) · [Sliding Window (27)](#sliding-window) · [Stack & Queue (12)](#stack-queue) · [Binary Search (18)](#binary-search) · [Linked List (4)](#linked-list) · [Trees (14)](#trees) · [Trie (3)](#trie) · [Heap / Priority Queue (11)](#heap-priority-queue) · [Intervals (4)](#intervals) · [Greedy (45)](#greedy) · [Backtracking (6)](#backtracking) · [Graphs (12)](#graphs) · [Union Find (9)](#union-find) · [Dynamic Programming (47)](#dynamic-programming) · [Bit Manipulation (19)](#bit-manipulation) · [Math & Geometry (42)](#math-geometry) · [Strings (28)](#strings) · [Matrix / Grid (25)](#matrix-grid) · [Design (9)](#design)
+[Arrays & Hashing (46)](#arrays-hashing) · [Two Pointers (18)](#two-pointers) · [Sliding Window (28)](#sliding-window) · [Stack & Queue (12)](#stack-queue) · [Binary Search (22)](#binary-search) · [Linked List (6)](#linked-list) · [Trees (17)](#trees) · [Trie (4)](#trie) · [Heap / Priority Queue (13)](#heap-priority-queue) · [Intervals (5)](#intervals) · [Greedy (50)](#greedy) · [Backtracking (6)](#backtracking) · [Graphs (20)](#graphs) · [Union Find (10)](#union-find) · [Dynamic Programming (54)](#dynamic-programming) · [Bit Manipulation (19)](#bit-manipulation) · [Math & Geometry (50)](#math-geometry) · [Strings (37)](#strings) · [Matrix / Grid (26)](#matrix-grid) · [Design (9)](#design)
 
 ## Problem Index by Topic
 
 ### Arrays & Hashing
 
-_45 problems_
+_46 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -60,6 +62,7 @@ _45 problems_
 | 961 | N-Repeated Element in Size 2N Array | Easy | [View](./arrays-and-hashing/0961_n_repeated_element_in_size_2n_array.md) |
 | 1128 | Number of Equivalent Domino Pairs | Easy | [View](./arrays-and-hashing/1128_number_of_equivalent_domino_pairs.md) |
 | 1200 | Minimum Absolute Difference | Easy | [View](./arrays-and-hashing/1200_minimum_absolute_difference.md) |
+| 1331 | Rank Transform of an Array | Easy | [View](./arrays-and-hashing/1331_rank_transform_of_an_array.md) |
 | 1394 | Find Lucky Integer in an Array | Easy | [View](./arrays-and-hashing/1394_find_lucky_integer_in_an_array.md) |
 | 1437 | Check If All 1's Are at Least Length K Places Away | Easy | [View](./arrays-and-hashing/1437_check_if_all_1s_are_at_least_length_k_places_away.md) |
 | 1534 | Count Good Triplets | Easy | [View](./arrays-and-hashing/1534_count_good_triplets.md) |
@@ -103,7 +106,7 @@ _45 problems_
 
 ### Two Pointers
 
-_17 problems_
+_18 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -124,16 +127,18 @@ _17 problems_
 | 2563 | Count the Number of Fair Pairs | Medium | [View](./two-pointers/2563_count_the_number_of_fair_pairs.md) |
 | 2570 | Merge Two 2D Arrays by Summing Values | Easy | [View](./two-pointers/2570_merge_two_2d_arrays_by_summing_values.md) |
 | 3403 | Find the Lexicographically Largest String From the Box I | Medium | [View](./two-pointers/3403_find_the_lexicographically_largest_string_from_the_box_i.md) |
+| 3867 | Sum of GCD of Formed Pairs | Medium | [View](./two-pointers/3867_sum_of_gcd_of_formed_pairs.md) |
 
 ### Sliding Window
 
-_27 problems_
+_28 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 837 | New 21 Game | Medium | [View](./sliding-window/0837_new_21_game.md) |
 | 904 | Fruit Into Baskets | Medium | [View](./sliding-window/0904_fruit_into_baskets.md) |
 | 1358 | Number of Substrings Containing All Three Characters | Medium | [View](./sliding-window/1358_number_of_substrings_containing_all_three_characters.md) |
+| 1358 | Number of Substrings Containing All Three Characters (v2) | Medium | [View](./sliding-window/1358_number_of_substrings_containing_all_three_characters_v2.md) |
 | 1493 | Longest Subarray of 1's After Deleting One Element | Medium | [View](./sliding-window/1493_longest_subarray_of_1s_after_deleting_one_element.md) |
 | 1695 | Maximum Erasure Value | Medium | [View](./sliding-window/1695_maximum_erasure_value.md) |
 | 1984 | Minimum Difference Between Highest and Lowest of K Scores | Easy | [View](./sliding-window/1984_minimum_difference_between_highest_and_lowest_of_k_scores.md) |
@@ -180,7 +185,7 @@ _12 problems_
 
 ### Binary Search
 
-_21 problems_
+_22 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -200,6 +205,7 @@ _21 problems_
 | 2616 | Minimize the Maximum Difference of Pairs | Medium | [View](./binary-search/2616_minimize_the_maximum_difference_of_pairs.md) |
 | 3161 | Block Placement Queries | Hard | [View](./binary-search/3161_block_placement_queries.md) |
 | 3296 | Minimum Number of Seconds to Make Mountain Height Zero | Medium | [View](./binary-search/3296_minimum_number_of_seconds_to_make_mountain_height_zero.md) |
+| 3312 | Sorted GCD Pair Queries | Hard | [View](./binary-search/3312_sorted_gcd_pair_queries.md) |
 | 3350 | Adjacent Increasing Subarrays Detection II | Medium | [View](./binary-search/3350_adjacent_increasing_subarrays_detection_ii.md) |
 | 3356 | Zero Array Transformation II | Medium | [View](./binary-search/3356_zero_array_transformation_ii.md) |
 | 3464 | Maximize the Distance Between Points on a Square | Hard | [View](./binary-search/3464_maximize_the_distance_between_points_on_a_square.md) |
@@ -256,7 +262,7 @@ _4 problems_
 
 ### Heap / Priority Queue
 
-_12 problems_
+_13 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -267,6 +273,7 @@ _12 problems_
 | 2163 | Minimum Difference in Sums After Removal of Elements | Hard | [View](./heap/2163_minimum_difference_in_sums_after_removal_of_elements.md) |
 | 2402 | Meeting Rooms III | Hard | [View](./heap/2402_meeting_rooms_iii.md) |
 | 2402 | Meeting Rooms III | Hard | [View](./heap/2402_meeting_rooms_iii_v2.md) |
+| 2812 | Find the Safest Path in a Grid | Medium | [View](./heap/2812_find_the_safest_path_in_a_grid.md) |
 | 3013 | Divide an Array Into Subarrays With Minimum Cost II | Hard | [View](./heap/3013_divide_an_array_into_subarrays_with_minimum_cost_ii.md) |
 | 3318 | Find X-Sum of All K-Long Subarrays I | Easy | [View](./heap/3318_find_x_sum_of_all_k_long_subarrays_i.md) |
 | 3321 | Find X-Sum of All K-Long Subarrays II | Hard | [View](./heap/3321_find_x_sum_of_all_k_long_subarrays_ii.md) |
@@ -275,18 +282,19 @@ _12 problems_
 
 ### Intervals
 
-_4 problems_
+_5 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 57 | Insert Interval | Medium | [View](./intervals/0057_insert_interval.md) |
+| 1288 | Remove Covered Intervals | Medium | [View](./intervals/1288_remove_covered_intervals.md) |
 | 3169 | Count Days Without Meetings | Medium | [View](./intervals/3169_count_days_without_meetings.md) |
 | 3347 | Maximum Frequency of an Element After Performing Operations II | Hard | [View](./intervals/3347_maximum_frequency_of_an_element_after_performing_operations_ii.md) |
 | 3355 | Zero Array Transformation I | Medium | [View](./intervals/3355_zero_array_transformation_i.md) |
 
 ### Greedy
 
-_49 problems_
+_50 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -304,6 +312,7 @@ _49 problems_
 | 1689 | Partitioning Into Minimum Number of Deci-Binary Numbers | Medium | [View](./greedy/1689_partitioning_into_minimum_number_of_deci_binary_numbers.md) |
 | 1733 | Minimum Number of People to Teach | Medium | [View](./greedy/1733_minimum_number_of_people_to_teach.md) |
 | 1833 | Maximum Ice Cream Bars | Medium | [View](./greedy/1833_maximum_ice_cream_bars.md) |
+| 1846 | Maximum Element After Decreasing and Rearranging | Medium | [View](./greedy/1846_maximum_element_after_decreasing_and_rearranging.md) |
 | 2016 | Maximum Difference Between Increasing Elements | Easy | [View](./greedy/2016_maximum_difference_between_increasing_elements.md) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | [View](./greedy/2078_two_furthest_houses_with_different_colors.md) |
 | 2126 | Destroying Asteroids | Medium | [View](./greedy/2126_destroying_asteroids.md) |
@@ -355,7 +364,7 @@ _6 problems_
 
 ### Graphs
 
-_15 problems_
+_20 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -367,17 +376,22 @@ _15 problems_
 | 1976 | Number of Ways to Arrive at Destination | Medium | [View](./graphs/1976_number_of_ways_to_arrive_at_destination_v2.md) |
 | 2115 | Find All Possible Recipes from Given Supplies | Medium | [View](./graphs/2115_find_all_possible_recipes_from_given_supplies.md) |
 | 2359 | Find Closest Node to Given Two Nodes | Medium | [View](./graphs/2359_find_closest_node_to_given_two_nodes.md) |
+| 2492 | Minimum Score of a Path Between Two Cities | Medium | [View](./graphs/2492_minimum_score_of_a_path_between_two_cities.md) |
 | 2976 | Minimum Cost to Convert String I | Medium | [View](./graphs/2976_minimum_cost_to_convert_string_i.md) |
 | 2977 | Minimum Cost to Convert String II | Hard | [View](./graphs/2977_minimum_cost_to_convert_string_ii.md) |
+| 3286 | Find a Safe Walk Through a Grid | Medium | [View](./graphs/3286_find_a_safe_walk_through_a_grid.md) |
 | 3341 | Find Minimum Time to Reach Last Room I | Medium | [View](./graphs/3341_find_minimum_time_to_reach_last_room_i.md) |
 | 3342 | Find Minimum Time to Reach Last Room II | Medium | [View](./graphs/3342_find_minimum_time_to_reach_last_room_ii.md) |
+| 3532 | Path Existence Queries in a Graph I | Medium | [View](./graphs/3532_path_existence_queries_in_a_graph_i.md) |
+| 3534 | Path Existence Queries in a Graph II | Hard | [View](./graphs/3534_path_existence_queries_in_a_graph_ii.md) |
+| 3620 | Network Recovery Pathways | Hard | [View](./graphs/3620_network_recovery_pathways.md) |
 | 3629 | Minimum Jumps to Reach End via Prime Teleportation | Medium | [View](./graphs/3629_minimum_jumps_to_reach_end_via_prime_teleportation.md) |
 | 3640 | Maximum Manhattan Distance After K Changes | Medium | [View](./graphs/3640_maximum_manhattan_distance_after_k_changes.md) |
 | 3661 | Select K Disjoint Special Substrings | Hard | [View](./graphs/3661_select_k_disjoint_special_substrings.md) |
 
 ### Union Find
 
-_9 problems_
+_10 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -388,12 +402,13 @@ _9 problems_
 | 2092 | Find All People With Secret | Hard | [View](./union-find/2092_find_all_people_with_secret.md) |
 | 2503 | Maximum Number of Points From Grid Queries | Hard | [View](./union-find/2503_maximum_number_of_points_from_grid_queries.md) |
 | 2685 | Count the Number of Complete Components | Medium | [View](./union-find/2685_count_the_number_of_complete_components.md) |
+| 2685 | Count the Number of Complete Components (v2) | Medium | [View](./union-find/2685_count_the_number_of_complete_components_v2.md) |
 | 3108 | Minimum Cost Walk in Weighted Graph | Hard | [View](./union-find/3108_minimum_cost_walk_in_weighted_graph.md) |
 | 3607 | Power Grid Maintenance | Medium | [View](./union-find/3607_power_grid_maintenance.md) |
 
 ### Dynamic Programming
 
-_52 problems_
+_54 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -412,6 +427,7 @@ _52 problems_
 | 1039 | Minimum Score Triangulation of Polygon | Medium | [View](./dynamic-programming/1039_minimum_score_triangulation_of_polygon.md) |
 | 1262 | Greatest Sum Divisible by Three | Medium | [View](./dynamic-programming/1262_greatest_sum_divisible_by_three.md) |
 | 1277 | Count Square Submatrices with All Ones | Medium | [View](./dynamic-programming/1277_count_square_submatrices_with_all_ones.md) |
+| 1301 | Number of Paths with Max Score | Hard | [View](./dynamic-programming/1301_number_of_paths_with_max_score.md) |
 | 1411 | Number of Ways to Paint N × 3 Grid | Hard | [View](./dynamic-programming/1411_number_of_ways_to_paint_n_x_3_grid.md) |
 | 1458 | Max Dot Product of Two Subsequences | Hard | [View](./dynamic-programming/1458_max_dot_product_of_two_subsequences.md) |
 | 1578 | Minimum Time to Make Rope Colorful | Medium | [View](./dynamic-programming/1578_minimum_time_to_make_rope_colorful.md) |
@@ -441,6 +457,7 @@ _52 problems_
 | 3202 | Find the Maximum Length of Valid Subsequence II | Medium | [View](./dynamic-programming/3202_find_the_maximum_length_of_valid_subsequence_ii.md) |
 | 3225 | Maximum Score From Grid Operations | Hard | [View](./dynamic-programming/3225_maximum_score_from_grid_operations.md) |
 | 3335 | Total Characters in String After Transformations I | Medium | [View](./dynamic-programming/3335_total_characters_in_string_after_transformations_i.md) |
+| 3336 | Find the Number of Subsequences With Equal GCD | Hard | [View](./dynamic-programming/3336_find_the_number_of_subsequences_with_equal_gcd.md) |
 | 3343 | Count Number of Balanced Permutations | Hard | [View](./dynamic-programming/3343_count_number_of_balanced_permutations.md) |
 | 3363 | Find the Maximum Number of Fruits Collected | Hard | [View](./dynamic-programming/3363_find_the_maximum_number_of_fruits_collected.md) |
 | 3381 | Maximum Subarray Sum With Length Divisible by K | Medium | [View](./dynamic-programming/3381_maximum_subarray_sum_with_length_divisible_by_k.md) |
@@ -478,7 +495,7 @@ _19 problems_
 
 ### Math & Geometry
 
-_47 problems_
+_50 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -488,6 +505,7 @@ _47 problems_
 | 869 | Reordered Power of 2 | Medium | [View](./math-and-geometry/0869_reordered_power_of_2.md) |
 | 1015 | Smallest Integer Divisible By K | Medium | [View](./math-and-geometry/1015_smallest_integer_divisible_by_k.md) |
 | 1266 | Minimum Time Visiting All Points | Easy | [View](./math-and-geometry/1266_minimum_time_visiting_all_points.md) |
+| 1291 | Sequential Digits | Medium | [View](./math-and-geometry/1291_sequential_digits.md) |
 | 1295 | Find Numbers with Even Number of Digits | Easy | [View](./math-and-geometry/1295_find_numbers_with_even_number_of_digits.md) |
 | 1304 | Find N Unique Integers Sum up to Zero | Easy | [View](./math-and-geometry/1304_find_n_unique_integers_sum_up_to_zero.md) |
 | 1317 | Convert Integer to the Sum of Two No-Zero Integers | Easy | [View](./math-and-geometry/1317_convert_integer_to_the_sum_of_two_no_zero_integers.md) |
@@ -527,12 +545,14 @@ _47 problems_
 | 3577 | Count the Number of Computer Unlocking Permutations | Medium | [View](./math-and-geometry/3577_count_the_number_of_computer_unlocking_permutations.md) |
 | 3623 | Count Number of Trapezoids II | Hard | [View](./math-and-geometry/3623_count_number_of_trapezoids_ii.md) |
 | 3653 | Find the Count of Good Integers | Hard | [View](./math-and-geometry/3653_find_the_count_of_good_integers.md) |
+| 3658 | GCD of Odd and Even Sums | Easy | [View](./math-and-geometry/3658_gcd_of_odd_and_even_sums.md) |
 | 3751 | Total Waviness | Medium | [View](./math-and-geometry/3751_total_waviness.md) |
 | 3753 | Total Waviness of Numbers in Range II | Hard | [View](./math-and-geometry/3753_total_waviness_of_numbers_in_range_ii.md) |
+| 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Easy | [View](./math-and-geometry/3754_concatenate_non_zero_digits_and_multiply_by_sum_i.md) |
 
 ### Strings
 
-_35 problems_
+_37 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -550,6 +570,7 @@ _35 problems_
 | 1784 | Check if Binary String Has at Most One Segment of Ones | Easy | [View](./strings/1784_check_if_binary_string_has_at_most_one_segment_of_ones.md) |
 | 1935 | Maximum Number of Words You Can Type | Easy | [View](./strings/1935_maximum_number_of_words_you_can_type.md) |
 | 1957 | Delete Characters to Make Fancy String | Easy | [View](./strings/1957_delete_characters_to_make_fancy_string.md) |
+| 1967 | Number of Strings That Appear as Substrings in Word | Easy | [View](./strings/1967_number_of_strings_that_appear_as_substrings_in_word.md) |
 | 2011 | Final Value of Variable After Performing Operations | Easy | [View](./strings/2011_final_value_of_variable_after_performing_operations.md) |
 | 2081 | Sum of k-Mirror Numbers | Hard | [View](./strings/2081_sum_of_k_mirror_numbers.md) |
 | 2138 | Divide a String Into Groups of Size k | Easy | [View](./strings/2138_divide_a_string_into_groups_of_size_k.md) |
@@ -568,6 +589,7 @@ _35 problems_
 | 3541 | Find Most Frequent Vowel and Consonant | Easy | [View](./strings/3541_find_most_frequent_vowel_and_consonant.md) |
 | 3612 | Process String with Special Operations I | Medium | [View](./strings/3612_process_string_with_special_operations_i.md) |
 | 3614 | Process String with Special Operations II | Hard | [View](./strings/3614_process_string_with_special_operations_ii.md) |
+| 3756 | Concatenate Non-Zero Digits and Multiply by Sum II | Medium | [View](./strings/3756_concatenate_non_zero_digits_and_multiply_by_sum_ii.md) |
 | 3761 | Maximum and Minimum Sums of At Most Size K Subsequences | Medium | [View](./strings/3761_maximum_and_minimum_sums_of_at_most_size_k_subsequences.md) |
 | 3783 | Find the Index of Permutation | Easy | [View](./strings/3783_find_the_index_of_permutation.md) |
 | 3838 | Weighted Word Mapping | Easy | [View](./strings/3838_weighted_word_mapping.md) |
