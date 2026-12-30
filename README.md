@@ -2,7 +2,7 @@
 
 # LeetCode Solutions and Notes
 
-My notes and solutions from daily LeetCode practice, organised by topic. There are 450+ solutions documented here so far, in Python and C++. My full practice history is on my [LeetCode profile](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/).
+My notes and solutions from daily LeetCode practice, organised by topic. There are 460+ solutions documented here so far, in Python and C++. My full practice history is on my [LeetCode profile](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/).
 
 Each problem has its own Markdown file with:
 
@@ -23,37 +23,37 @@ DAILY-_DSA_Q_LEETCODE/
 │
 ├── README.md
 ├── CLAUDE.md
-├── arrays-and-hashing/   (46 problems)
+├── arrays-and-hashing/   (47 problems)
 ├── two-pointers/   (18 problems)
 ├── sliding-window/   (28 problems)
-├── stack-and-queue/   (12 problems)
+├── stack-and-queue/   (13 problems)
 ├── binary-search/   (22 problems)
 ├── linked-list/   (6 problems)
 ├── trees/   (17 problems)
 ├── trie/   (4 problems)
 ├── heap/   (13 problems)
 ├── intervals/   (5 problems)
-├── greedy/   (50 problems)
+├── greedy/   (52 problems)
 ├── backtracking/   (6 problems)
 ├── graphs/   (20 problems)
 ├── union-find/   (10 problems)
-├── dynamic-programming/   (54 problems)
-├── bit-manipulation/   (19 problems)
-├── math-and-geometry/   (50 problems)
-├── strings/   (37 problems)
-├── matrix/   (26 problems)
+├── dynamic-programming/   (56 problems)
+├── bit-manipulation/   (21 problems)
+├── math-and-geometry/   (53 problems)
+├── strings/   (41 problems)
+├── matrix/   (27 problems)
 ├── design/   (9 problems)
 ```
 
 ## Topics
 
-[Arrays & Hashing (46)](#arrays-hashing) · [Two Pointers (18)](#two-pointers) · [Sliding Window (28)](#sliding-window) · [Stack & Queue (12)](#stack-queue) · [Binary Search (22)](#binary-search) · [Linked List (6)](#linked-list) · [Trees (17)](#trees) · [Trie (4)](#trie) · [Heap / Priority Queue (13)](#heap-priority-queue) · [Intervals (5)](#intervals) · [Greedy (50)](#greedy) · [Backtracking (6)](#backtracking) · [Graphs (20)](#graphs) · [Union Find (10)](#union-find) · [Dynamic Programming (54)](#dynamic-programming) · [Bit Manipulation (19)](#bit-manipulation) · [Math & Geometry (50)](#math-geometry) · [Strings (37)](#strings) · [Matrix / Grid (26)](#matrix-grid) · [Design (9)](#design)
+[Arrays & Hashing (47)](#arrays-hashing) · [Two Pointers (18)](#two-pointers) · [Sliding Window (28)](#sliding-window) · [Stack & Queue (13)](#stack-queue) · [Binary Search (22)](#binary-search) · [Linked List (6)](#linked-list) · [Trees (17)](#trees) · [Trie (4)](#trie) · [Heap / Priority Queue (13)](#heap-priority-queue) · [Intervals (5)](#intervals) · [Greedy (52)](#greedy) · [Backtracking (6)](#backtracking) · [Graphs (20)](#graphs) · [Union Find (10)](#union-find) · [Dynamic Programming (56)](#dynamic-programming) · [Bit Manipulation (21)](#bit-manipulation) · [Math & Geometry (53)](#math-geometry) · [Strings (41)](#strings) · [Matrix / Grid (27)](#matrix-grid) · [Design (9)](#design)
 
 ## Problem Index by Topic
 
 ### Arrays & Hashing
 
-_46 problems_
+_47 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -65,6 +65,7 @@ _46 problems_
 | 1331 | Rank Transform of an Array | Easy | [View](./arrays-and-hashing/1331_rank_transform_of_an_array.md) |
 | 1394 | Find Lucky Integer in an Array | Easy | [View](./arrays-and-hashing/1394_find_lucky_integer_in_an_array.md) |
 | 1437 | Check If All 1's Are at Least Length K Places Away | Easy | [View](./arrays-and-hashing/1437_check_if_all_1s_are_at_least_length_k_places_away.md) |
+| 1464 | Maximum Product of Two Elements in an Array | Easy | [View](./arrays-and-hashing/1464_maximum_product_of_two_elements_in_an_array.md) |
 | 1534 | Count Good Triplets | Easy | [View](./arrays-and-hashing/1534_count_good_triplets.md) |
 | 1550 | Three Consecutive Odds | Easy | [View](./arrays-and-hashing/1550_three_consecutive_odds.md) |
 | 1732 | Find the Highest Altitude | Easy | [View](./arrays-and-hashing/1732_find_the_highest_altitude.md) |
@@ -166,11 +167,12 @@ _28 problems_
 
 ### Stack & Queue
 
-_12 problems_
+_13 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 85 | Maximal Rectangle | Hard | [View](./stack-and-queue/0085_maximal_rectangle.md) |
+| 1081 | Smallest Subsequence of Distinct Characters | Medium | [View](./stack-and-queue/1081_smallest_subsequence_of_distinct_characters.md) |
 | 1504 | Count Submatrices With All Ones | Medium | [View](./stack-and-queue/1504_count_submatrices_with_all_ones.md) |
 | 1526 | Minimum Number of Increments on Subarrays to Form a Target Array | Hard | [View](./stack-and-queue/1526_minimum_number_of_increments_on_subarrays_to_form_a_target_array.md) |
 | 1653 | Minimum Deletions to Make String Balanced | Medium | [View](./stack-and-queue/1653_minimum_deletions_to_make_string_balanced.md) |
@@ -294,7 +296,7 @@ _5 problems_
 
 ### Greedy
 
-_50 problems_
+_52 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -330,6 +332,8 @@ _50 problems_
 | 2918 | Minimum Equal Sum of Two Arrays After Replacing Zeros | Medium | [View](./greedy/2918_minimum_equal_sum_of_two_arrays_after_replacing_zeros.md) |
 | 2943 | Maximize Area of Square Hole in Grid | Medium | [View](./greedy/2943_maximize_area_of_square_hole_in_grid.md) |
 | 2966 | Divide Array Into Arrays With Max Difference | Medium | [View](./greedy/2966_divide_array_into_arrays_with_max_difference.md) |
+| 3014 | Minimum Number of Pushes to Type Word I | Easy | [View](./greedy/3014_minimum_number_of_pushes_to_type_word_i.md) |
+| 3016 | Minimum Number of Pushes to Type Word II | Medium | [View](./greedy/3016_minimum_number_of_pushes_to_type_word_ii.md) |
 | 3074 | Apple Redistribution into Boxes | Easy | [View](./greedy/3074_apple_redistribution_into_boxes.md) |
 | 3075 | Maximize Happiness of Selected Children | Medium | [View](./greedy/3075_maximize_happiness_of_selected_children.md) |
 | 3085 | Minimum Deletions to Make String K-Special | Medium | [View](./greedy/3085_minimum_deletions_to_make_string_k_special.md) |
@@ -408,7 +412,7 @@ _10 problems_
 
 ### Dynamic Programming
 
-_54 problems_
+_56 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -418,6 +422,7 @@ _54 problems_
 | 396 | Rotate Function | Medium | [View](./dynamic-programming/0396_rotate_function.md) |
 | 416 | Partition Equal Subset Sum | Medium | [View](./dynamic-programming/0416_partition_equal_subset_sum.md) |
 | 474 | Ones and Zeroes | Medium | [View](./dynamic-programming/0474_ones_and_zeroes.md) |
+| 486 | Predict the Winner | Medium | [View](./dynamic-programming/0486_predict_the_winner.md) |
 | 712 | Minimum ASCII Delete Sum for Two Strings | Medium | [View](./dynamic-programming/0712_minimum_ascii_delete_sum_for_two_strings.md) |
 | 790 | Domino and Tromino Tiling | Medium | [View](./dynamic-programming/0790_domino_and_tromino_tiling.md) |
 | 799 | Champagne Tower | Medium | [View](./dynamic-programming/0799_champagne_tower.md) |
@@ -462,6 +467,7 @@ _54 problems_
 | 3363 | Find the Maximum Number of Fruits Collected | Hard | [View](./dynamic-programming/3363_find_the_maximum_number_of_fruits_collected.md) |
 | 3381 | Maximum Subarray Sum With Length Divisible by K | Medium | [View](./dynamic-programming/3381_maximum_subarray_sum_with_length_divisible_by_k.md) |
 | 3459 | Length of Longest V-Shaped Diagonal Segment | Hard | [View](./dynamic-programming/3459_length_of_longest_v_shaped_diagonal_segment.md) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./dynamic-programming/3530_maximum_profit_from_valid_topological_order_in_dag.md) |
 | 3539 | Find Sum of Array Product of Magical Sequences | Hard | [View](./dynamic-programming/3539_find_sum_of_array_product_of_magical_sequences.md) |
 | 3650 | Longest Subsequence with Decreasing Adjacent Difference | Hard | [View](./dynamic-programming/3650_longest_subsequence_with_decreasing_adjacent_difference.md) |
 | 3699 | Number of ZigZag Arrays I | Hard | [View](./dynamic-programming/3699_number_of_zigzag_arrays_i.md) |
@@ -469,7 +475,7 @@ _54 problems_
 
 ### Bit Manipulation
 
-_19 problems_
+_21 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -492,16 +498,19 @@ _19 problems_
 | 3314 | Construct the Minimum Bitwise Array I | Easy | [View](./bit-manipulation/3314_construct_the_minimum_bitwise_array_i.md) |
 | 3315 | Construct the Minimum Bitwise Array II | Medium | [View](./bit-manipulation/3315_construct_the_minimum_bitwise_array_ii.md) |
 | 3370 | Smallest Number With All Set Bits | Easy | [View](./bit-manipulation/3370_smallest_number_with_all_set_bits.md) |
+| 3513 | Number of Unique XOR Triplets I | Medium | [View](./bit-manipulation/3513_number_of_unique_xor_triplets_i.md) |
+| 3514 | Number of Unique XOR Triplets II | Medium | [View](./bit-manipulation/3514_number_of_unique_xor_triplets_ii.md) |
 
 ### Math & Geometry
 
-_50 problems_
+_53 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 66 | Plus One | Easy | [View](./math-and-geometry/0066_plus_one.md) |
 | 66 | Plus One (v2) | Easy | [View](./math-and-geometry/0066_plus_one_v2.md) |
 | 326 | Power of Three | Easy | [View](./math-and-geometry/0326_power_of_three.md) |
+| 628 | Maximum Product of Three Numbers | Easy | [View](./math-and-geometry/0628_maximum_product_of_three_numbers.md) |
 | 869 | Reordered Power of 2 | Medium | [View](./math-and-geometry/0869_reordered_power_of_2.md) |
 | 1015 | Smallest Integer Divisible By K | Medium | [View](./math-and-geometry/1015_smallest_integer_divisible_by_k.md) |
 | 1266 | Minimum Time Visiting All Points | Easy | [View](./math-and-geometry/1266_minimum_time_visiting_all_points.md) |
@@ -519,6 +528,7 @@ _50 problems_
 | 1840 | Maximum Building Height | Hard | [View](./math-and-geometry/1840_maximum_building_height.md) |
 | 1922 | Count Good Numbers | Medium | [View](./math-and-geometry/1922_count_good_numbers.md) |
 | 1925 | Count Square Sum Triples | Easy | [View](./math-and-geometry/1925_count_square_sum_triples.md) |
+| 1979 | Find Greatest Common Divisor of Array | Easy | [View](./math-and-geometry/1979_find_greatest_common_divisor_of_array.md) |
 | 2048 | Next Greater Numerically Balanced Number | Medium | [View](./math-and-geometry/2048_next_greater_numerically_balanced_number.md) |
 | 2169 | Count Operations to Obtain Zero | Easy | [View](./math-and-geometry/2169_count_operations_to_obtain_zero.md) |
 | 2221 | Find Triangular Sum of an Array | Medium | [View](./math-and-geometry/2221_find_triangular_sum_of_an_array.md) |
@@ -542,6 +552,7 @@ _50 problems_
 | 3495 | Minimum Operations to Make Binary Array Elements Equal to One I | Medium | [View](./math-and-geometry/3495_minimum_operations_to_make_binary_array_elements_equal_to_one_i.md) |
 | 3516 | Find Closest Person | Easy | [View](./math-and-geometry/3516_find_closest_person.md) |
 | 3531 | Count Covered Buildings | Medium | [View](./math-and-geometry/3531_count_covered_buildings.md) |
+| 3536 | Maximum Product of Two Digits | Easy | [View](./math-and-geometry/3536_maximum_product_of_two_digits.md) |
 | 3577 | Count the Number of Computer Unlocking Permutations | Medium | [View](./math-and-geometry/3577_count_the_number_of_computer_unlocking_permutations.md) |
 | 3623 | Count Number of Trapezoids II | Hard | [View](./math-and-geometry/3623_count_number_of_trapezoids_ii.md) |
 | 3653 | Find the Count of Good Integers | Hard | [View](./math-and-geometry/3653_find_the_count_of_good_integers.md) |
@@ -552,7 +563,7 @@ _50 problems_
 
 ### Strings
 
-_37 problems_
+_41 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -586,6 +597,10 @@ _37 problems_
 | 3227 | Vowels Game in a String | Medium | [View](./strings/3227_vowels_game_in_a_string.md) |
 | 3330 | Find the Original Typed String I | Easy | [View](./strings/3330_find_the_original_typed_string_i.md) |
 | 3442 | Maximum Difference Between Even and Odd Frequency I | Easy | [View](./strings/3442_maximum_difference_between_even_and_odd_frequency_i.md) |
+| 3499 | Maximize Active Section with Trade I | Medium | [View](./strings/3499_maximize_active_section_with_trade_i.md) |
+| 3501 | Maximize Active Section with Trade II | Hard | [View](./strings/3501_maximize_active_section_with_trade_ii.md) |
+| 3517 | Smallest Palindromic Rearrangement I | Medium | [View](./strings/3517_smallest_palindromic_rearrangement_i.md) |
+| 3518 | Smallest Palindromic Rearrangement II | Hard | [View](./strings/3518_smallest_palindromic_rearrangement_ii.md) |
 | 3541 | Find Most Frequent Vowel and Consonant | Easy | [View](./strings/3541_find_most_frequent_vowel_and_consonant.md) |
 | 3612 | Process String with Special Operations I | Medium | [View](./strings/3612_process_string_with_special_operations_i.md) |
 | 3614 | Process String with Special Operations II | Hard | [View](./strings/3614_process_string_with_special_operations_ii.md) |
@@ -596,7 +611,7 @@ _37 problems_
 
 ### Matrix / Grid
 
-_26 problems_
+_27 problems_
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -606,6 +621,7 @@ _26 problems_
 | 417 | Pacific Atlantic Water Flow | Medium | [View](./matrix/0417_pacific_atlantic_water_flow.md) |
 | 840 | Magic Squares In Grid | Medium | [View](./matrix/0840_magic_squares_in_grid.md) |
 | 909 | Snakes and Ladders | Medium | [View](./matrix/0909_snakes_and_ladders.md) |
+| 1260 | Shift 2D Grid | Easy | [View](./matrix/1260_shift_2d_grid.md) |
 | 1391 | Check if There is a Valid Path in a Grid | Medium | [View](./matrix/1391_check_if_there_is_a_valid_path_in_a_grid.md) |
 | 1582 | Special Positions in a Binary Matrix | Easy | [View](./matrix/1582_special_positions_in_a_binary_matrix.md) |
 | 1625 | Lexicographically Smallest String After Applying Operations | Medium | [View](./matrix/1625_lexicographically_smallest_string_after_applying_operations.md) |
